@@ -1,0 +1,147 @@
+/* --- Global Styles & Fonts --- */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc; /* slate-50 */
+    color: #1e293b; /* slate-800 */
+    margin: 0;
+    line-height: 1.5;
+}
+
+.container {
+    width: 100%;
+    max-width: 1280px; /* Corresponds to container class in Tailwind */
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem; /* px-6 */
+    padding-right: 1.5rem; /* px-6 */
+}
+
+/* --- Header & Footer Styling --- */
+.site-header {
+    background-color: #ffffff;
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); /* shadow-sm */
+    text-align: center;
+    padding-top: 2rem; /* py-8 */
+    padding-bottom: 2rem; /* py-8 */
+}
+
+.site-header h1 {
+    font-size: 2.25rem; /* text-4xl */
+    line-height: 2.5rem;
+    font-weight: 700;
+    color: #0f172a; /* slate-900 */
+}
+
+.site-header .subtitle {
+    margin-top: 0.75rem;
+    font-size: 1.125rem; /* text-lg */
+    line-height: 1.75rem;
+    color: #475569; /* slate-600 */
+}
+
+.site-footer {
+    background-color: #1e293b; /* slate-800 */
+    margin-top: 4rem; /* mt-16 */
+    color: #94a3b8; /* slate-400 */
+    text-align: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* --- Main Content & Sections --- */
+main.container {
+    padding-top: 3rem; /* py-12 */
+    padding-bottom: 3rem; /* py-12 */
+}
+
+.tool-section {
+    margin-bottom: 4rem; /* mb-16 */
+}
+
+.section-title {
+    font-size: 1.875rem; /* text-3xl */
+    line-height: 2.25rem;
+    font-weight: 700;
+    margin-bottom: 2rem; /* mb-8 */
+    padding-bottom: 0.75rem; /* pb-3 */
+    border-bottom-width: 4px;
+}
+
+/* Section-specific border colors */
+#news-title { border-color: #3b82f6; } /* blue-500 */
+#email-title { border-color: #22c55e; } /* green-500 */
+#social-title { border-color: #a855f7; } /* purple-500 */
+
+
+/* --- Card Grid & Card Styling --- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2rem; /* gap-8 */
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 0.75rem; /* rounded-xl */
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); /* shadow-lg */
+    overflow: hidden;
+    padding: 1.5rem; /* p-6 */
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-0.5rem); /* hover:-translate-y-2 */
+}
+
+.card h3 {
+    font-size: 1.25rem; /* text-xl */
+    line-height: 1.75rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0.5rem; /* mb-2 */
+    color: #0f172a; /* slate-900 */
+}
+
+.card p {
+    color: #475569; /* slate-600 */
+    margin-bottom: 1rem; /* mb-4 */
+    height: 5rem; /* h-20 */
+}
+
+/* --- Button Styling --- */
+.btn {
+    display: inline-block;
+    font-weight: 600; /* font-semibold */
+    padding: 0.75rem 1.5rem; /* px-6 py-3 */
+    border-radius: 0.5rem; /* rounded-lg */
+    text-decoration: none;
+    color: #ffffff;
+    transition: background-color 0.3s;
+}
+
+.btn-blue { background-color: #3b82f6; }
+.btn-blue:hover { background-color: #2563eb; }
+
+.btn-green { background-color: #22c55e; }
+.btn-green:hover { background-color: #16a34a; }
+
+.btn-purple { background-color: #a855f7; }
+.btn-purple:hover { background-color: #9333ea; }
+
+
+/* --- Responsive Design (Media Queries) --- */
+@media (min-width: 768px) { /* md breakpoint */
+    .site-header h1 {
+        font-size: 3rem; /* md:text-5xl */
+        line-height: 1;
+    }
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) { /* lg breakpoint */
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
